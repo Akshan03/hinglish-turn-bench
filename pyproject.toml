@@ -1,0 +1,17 @@
+[project]
+name = "hinglish-turn-bench"
+version = "0.1.0"
+description = "Do end-of-turn detectors interrupt people more when they mix Hindi and English?"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "eot-bench",  # installed from vendor/eot-bench, see requirements.txt
+    "onnxruntime>=1.20",
+    "transformers>=4.48,<5",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

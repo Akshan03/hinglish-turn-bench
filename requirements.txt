@@ -1,0 +1,5 @@
+./vendor/eot-bench
+pyarrow>=18,<23  # newer releases need NumPy 2, eot-bench needs NumPy 1
+onnxruntime>=1.20
+transformers>=4.48,<5
+pytest>=8

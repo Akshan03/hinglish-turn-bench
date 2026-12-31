@@ -1,0 +1,13 @@
+.venv/
+.python312/
+.pip-cache/
+.pytest_cache/
+data/*
+!data/published_hi/
+models/
+__pycache__/
+*.wav
+*.part
+*.egg-info/
+.env
+vendor/eot-bench/build/
