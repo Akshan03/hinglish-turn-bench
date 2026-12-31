@@ -5,6 +5,7 @@
 data/*
 !data/published_hi/
 !data/tags.csv
+!data/tags.LICENSE
 models/
 __pycache__/
 *.wav

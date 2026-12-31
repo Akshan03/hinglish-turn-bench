@@ -242,7 +242,7 @@ HANDOFF.md                      moving to another laptop, step by step
 
 - **Hindi turns:** [`livekit/eot-bench-data`](https://huggingface.co/datasets/livekit/eot-bench-data) at `ae834af9e9bddf73d1f550c190aaeb99bf31f523`, CC BY 4.0. Test only, never for training.
 - **Published predictions and report:** [`data/published_hi/`](data/published_hi/) from eot-bench (Apache-2.0), checked in so comparisons need no paid APIs.
-- **Tag labels:** [`data/tags.csv`](data/tags.csv), 400 turns tagged by ear by the project author, included so the result is reproducible without re-tagging. It contains only turn IDs from the public dataset and a tag.
+- **Tag labels:** [`data/tags.csv`](data/tags.csv), 400 turns tagged by ear by the project author, included so the result is reproducible without re-tagging. It contains only turn IDs from the public dataset and a tag. Licensed CC BY 4.0; see [`data/tags.LICENSE`](data/tags.LICENSE).
 - **Scoring code:** [`vendor/eot-bench`](vendor/eot-bench), an unmodified copy of `eot_harness` from [livekit/eot-bench](https://github.com/livekit/eot-bench) at `40ecb13606bab9f284b71ae7ab04b6fa2345ceca`, Apache-2.0. Vendored because the full repository has paths too long for Windows. See `vendor/eot-bench/VENDORED.md`.
 - **Local models:**
   - [`adimyth/indic-smart-turn`](https://huggingface.co/adimyth/indic-smart-turn) at `caced04159b8396d4e04aba04f46a19e5befa83b`, BSD-2-Clause — `indic-smart-turn-base-fp32.onnx`, `indic-smart-turn-tiny-int8.onnx`.
@@ -250,4 +250,9 @@ HANDOFF.md                      moving to another laptop, step by step
   - [`deveshu/hinglish-turn-detector`](https://huggingface.co/deveshu/hinglish-turn-detector) at `e752654a4826039f76df85bb63c74294b68ffa13`, MIT — `model_int8.onnx`.
 - **Training data considered but not used:** [`adimyth/indic-smart-turn-data`](https://huggingface.co/datasets/adimyth/indic-smart-turn-data), CC BY 4.0.
 - **Excluded from Git on purpose:** the 100 MB Hindi audio, ONNX weights, `.venv`, the tagging audio page and generated predictions. `collect/download.py` fetches the pinned inputs; everything else is rebuilt by the commands above.
-- **Licence for this project's own code and tag labels:** not chosen yet. Third-party data, code and models keep their own licences listed above.
+
+## Licence
+
+- **Original code and documentation** in this repository: MIT — see [`LICENSE`](LICENSE).
+- **Tag labels** ([`data/tags.csv`](data/tags.csv)): CC BY 4.0 — see [`data/tags.LICENSE`](data/tags.LICENSE).
+- **Third-party material keeps its own licence:** vendored scoring code and published predictions are Apache-2.0; the Hindi turns are CC BY 4.0; the local models are BSD-2-Clause or MIT, as listed above. The root MIT licence does not override those terms.
