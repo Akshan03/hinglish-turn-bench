@@ -4,6 +4,7 @@
 .pytest_cache/
 data/*
 !data/published_hi/
+!data/tags.csv
 models/
 __pycache__/
 *.wav

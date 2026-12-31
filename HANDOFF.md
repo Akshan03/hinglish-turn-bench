@@ -38,20 +38,20 @@ This zip holds only our code. Python, libraries, audio and models are downloaded
 
 Results go to `data\ours_hi`. Each model is saved as it finishes.
 
-## 4. Get the week 1 answer
+## 4. See the result
 
        .\.venv\Scripts\python.exe -m analysis.by_group data\tags.csv
 
-Apply the decision rule in `README.md`. Don't change the rule after seeing results.
+`data\tags.csv` is already included, so tagging is not needed to reproduce it.
 
 ## Where things stand (31 Dec 2026)
 
-- Done on this laptop: steps 1 and 3. Python 3.12.8 venv, locked libraries, audio and models downloaded, tagging page built, `6 passed`, and all 13 published scores match (`analysis.check_published`).
+- Done: Python 3.12.8 venv, locked libraries, audio and models downloaded, `6 passed`, all 13 published scores match (`analysis.check_published`).
 - Done: all 4 local models ran on CPU. False cutoffs at 300 ms: Indic Smart Turn base fp32 15.9%, Indic tiny int8 35.5%, Moin Hinglish 48.2%, Deveshu Hinglish 49.5%. Outputs are in `data\ours_hi`.
-- Next: **you** tag the 400 turns (step 2), save `data\tags.csv`, then run step 4 (`analysis.by_group`). Nothing else blocks week 1.
-- Not done: tagging, everything from week 2 on. See `PLAN.md`.
+- Done: all 400 turns tagged by ear; tags are in `data\tags.csv` (182 none, 114 few, 102 mixed, 2 english, 0 unclear) and included in the repo.
+- Done: group comparison run. Primary models were not worse on mixed turns: LiveKit v1.1 −8.3 points [−16.0, −1.5], Indic base −4.6 [−15.4, +4.1]. Both upper bounds are below +5, so the pre-written rule says **stop**. No collection or training was done. See `README.md` for the full table.
+- Repo is public: `https://github.com/Akshan03/hinglish-turn-bench` (`main`). `data/` (except `data/published_hi/` and `data/tags.csv`), `models/` and `.venv/` are ignored by Git on purpose.
 - `PLAN.md` mentions `uv`. We dropped it because Windows blocked its unsigned files.
-- Pushed to the private GitHub repo `https://github.com/Akshan03/hinglish-turn-bench` (`main`). Use the `Akshan03` GitHub account. `data/` (except `data/published_hi/`), `models/` and `.venv/` are ignored by Git on purpose.
 
 ## Using Claude Code on the new laptop
 
